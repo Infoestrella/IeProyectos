@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<view>
+    <columns>
+        <column name="Proyecto" order="176">
+            <widget type="autocomplete" fieldname="idproyecto">
+                <values source="proyectos" fieldcode="idproyecto" fieldtitle="nombre"/>
+            </widget>
+        </column>
+    </columns>
+</view>
