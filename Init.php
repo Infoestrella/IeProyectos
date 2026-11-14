@@ -8,6 +8,7 @@ class Init extends InitClass
 {
     public function init(): void
     {
+        $this->loadExtension(new Extension\Controller\EditProyecto());
     }
 
     public function update(): void
